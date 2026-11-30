@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WG-Party//Einladung//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wg-party-20261218@deafaedi.github.io
+DTSTAMP:20261130T220000Z
+DTSTART:20261218T190000Z
+DTEND:20261219T040000Z
+SUMMARY:WG-Party 🎉
+LOCATION:Mattenstrasse 56\, 4058 Basel
+DESCRIPTION:Motto: Streife! 🦓\nhttps://deafaedi.github.io/WG-Party-Einladung/
+URL:https://deafaedi.github.io/WG-Party-Einladung/
+END:VEVENT
+END:VCALENDAR

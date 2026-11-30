@@ -111,7 +111,13 @@ const EINSTELLUNGEN = {
     titel: "Mega, du bisch debi! 🎉",
     text: "",
     zeilen: [
-      { icon: "📅", label: "Datum", wert: "Fritig, 18. Dezämber 2026" },
+      { icon: "🗓️", label: "Datum", wert: "Fritig, 18. Dezämber 2026",
+        // Kalender-Eintrag 18.12. 20:00 – 19.12. 05:00 (Datei wg-party.ics)
+        links: [
+          { text: "Im Kalender speichere ↗", href: "wg-party.ics" },
+          { text: "Google Kalender ↗", href: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=WG-Party%20%F0%9F%8E%89&dates=20261218T190000Z/20261219T040000Z&location=Mattenstrasse%2056%2C%204058%20Basel&details=Motto%3A%20Streife!%20https%3A%2F%2Fdeafaedi.github.io%2FWG-Party-Einladung%2F" },
+        ],
+      },
       { icon: "🕗", label: "Zyt",   wert: "ab 20:00" },
       { icon: "📍", label: "Ort",   wert: "Mattenstrasse 56, 4058 Basel", karte: true },  // karte: true = Link zu Google Maps
       { icon: "🦓", label: "Motto", wert: "Streife!", hervor: true },   // hervor: true = gross & gestreift
