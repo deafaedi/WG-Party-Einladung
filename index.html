@@ -671,7 +671,8 @@
   <main id="app"></main>
   <canvas id="konfetti"></canvas>
 
-  <script src="einstellungen.js"></script>
+  <!-- Texte immer frisch laden (sonst zeigen Handys nach Änderungen noch die alte Version) -->
+  <script>document.write('<script src="einstellungen.js?v=' + Date.now() + '"><\/script>');</script>
   <script>
   (() => {
     const app = document.getElementById('app');
