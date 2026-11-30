@@ -1,0 +1,19 @@
+# Was NICHT auf GitHub (und damit ins Internet) soll:
+
+# Originalfotos und -videos (u.a. das Gruppenbild mit unverdeckten Gesichtern)
+bilder/
+
+# Alte Anleitung zur Gästeliste (nicht mehr gebraucht)
+ANMELDUNG-EINRICHTEN.md
+anmeldung-google-script.js
+
+# Im Ordner «medien» nur das hochladen, was die Seite wirklich braucht
+medien/*
+!medien/start-nacht.jpg
+!medien/tennis.jpg
+!medien/iikauf.jpg
+!medien/bisch-debi.jpg
+!medien/schrift/
+
+# Mac-Systemdateien
+.DS_Store
