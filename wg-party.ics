@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:wg-party-20261218@deafaedi.github.io
-DTSTAMP:20261130T220000Z
+DTSTAMP:20261130T222000Z
 DTSTART:20261218T190000Z
 DTEND:20261219T040000Z
-SUMMARY:WG-Party 🎉
+SUMMARY:WG-Party Dea\, Luis\, Noah und Louis 🎉
 LOCATION:Mattenstrasse 56\, 4058 Basel
 DESCRIPTION:Motto: Streife! 🦓\nhttps://deafaedi.github.io/WG-Party-Einladung/
 URL:https://deafaedi.github.io/WG-Party-Einladung/
